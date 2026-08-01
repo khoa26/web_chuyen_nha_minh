@@ -2,8 +2,9 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Chuyện Nhà Mình - Trò chuyện kết nối gia đình</title>
+    <link rel="preload" as="image" href="images/background_2.webp" type="image/webp" fetchpriority="high">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,7 +12,7 @@
     <!-- KHU VỰC THANH ĐIỀU HƯỚNG -->
     <header class="navbar">
         <!-- Bên trái: Tên thương hiệu/Logo -->
-        <div class="logo">Chuyện Nhà Mình</div>
+        <div class="logo" role="button" tabindex="0" aria-label="Về trang chủ Chuyện Nhà Mình">Chuyện Nhà Mình</div>
         
         <!-- Ở giữa: Các đường link điều hướng -->
         <nav class="nav-links">
@@ -163,21 +164,21 @@
             <div class="cf-grid">
                 <!-- Thẻ 1: Đông Hồ -->
                 <div class="cf-card">
-                    <img src="images/dong_ho.jpg" alt="Tranh Đông Hồ">
+                    <img src="images/dong_ho.jpg" alt="Tranh Đông Hồ" decoding="async">
                     <h4>Tranh Đông Hồ</h4>
                     <p>Tái hiện nét đẹp dân gian mộc mạc cùng không khí ấm áp của gia đình Việt.</p>
                 </div>
                 
                 <!-- Thẻ 2: Cổ tích -->
                 <div class="cf-card">
-                    <img src="images/truyen_co_tich.jpg" alt="Truyện cổ tích Việt Nam">
+                    <img src="images/truyen_co_tich.jpg" alt="Truyện cổ tích Việt Nam" decoding="async">
                     <h4>Truyện cổ tích Việt Nam</h4>
                     <p>Gợi nhớ những câu chuyện tuổi thơ đã nuôi dưỡng nhiều thế hệ.</p>
                 </div>
                 
                 <!-- Thẻ 3: Danh lam thắng cảnh -->
                 <div class="cf-card">
-                    <img src="images/danh_lam_thang_canh.jpg" alt="Danh lam thắng cảnh Việt Nam">
+                    <img src="images/danh_lam_thang_canh.jpg" alt="Danh lam thắng cảnh Việt Nam" decoding="async">
                     <h4>Danh lam thắng cảnh Việt Nam</h4>
                     <p>Khắc họa vẻ đẹp quê hương qua những hình ảnh giàu bản sắc văn hóa.</p>
                 </div>
@@ -193,10 +194,10 @@
     </footer>
 
     <!-- POPUP (MODAL) LIÊN HỆ -->
-    <div id="lien-he-modal" class="modal-overlay">
+    <div id="lien-he-modal" class="modal-overlay" role="presentation">
         <!-- Hộp nội dung nổi lên -->
-        <div class="contact-card modal-content">
-            <h3 class="brand-name">Chuyện Nhà Mình</h3>
+        <div class="contact-card modal-content" role="dialog" aria-modal="true" aria-labelledby="contact-title" tabindex="-1">
+            <h3 id="contact-title" class="brand-name">Chuyện Nhà Mình</h3>
             
             <ul class="contact-info">
                 <li>
@@ -221,5 +222,6 @@
         </div>
     </div>
     <script src="script.js"></script>
+
 </body>
 </html>
